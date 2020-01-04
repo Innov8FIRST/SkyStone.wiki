@@ -1,3 +1,5 @@
+# Starting from Loading Zone
+
 **blueNoBase:**
 * Checks if the Skystone is the first, second, or third block
      - moves right along the row of stones
@@ -49,6 +51,8 @@
 * Assuming the foundation is already in corner, the robot will drop the Skystone on the foundation
      - moves right before depositing stone
 * Drives back to park under bridge
+
+# Starting from anywhere
 
 **autoSimple:**
 * drives straight to park under the bridge
