@@ -31,7 +31,7 @@
 * Turns forward and drives into the building zone
 * Assuming the foundation has not been moved, the robot will drop the Skystone on the foundation
 * Moves foundation to the corner
-     - pulls/pushes it to the left
+     - pulls/pushes it to the right
 * Drives back to park under bridge
 
 **blueFull2:**
