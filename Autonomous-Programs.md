@@ -9,14 +9,14 @@
 * Drives back to park under the bridge
 
 **straightRight**
-*Goes straight 28" 
-*turns -90 degrees
-*Goes straight 30"
+* Goes straight 28" 
+* turns -90 degrees
+* Goes straight 30"
 
 **straightLeft**
-*Goes straight 28" 
-*turns 90 degrees
-*Goes straight 30"
+* Goes straight 28" 
+* turns 90 degrees
+* Goes straight 30"
 **redNoBase:**
 * Checks if the Skystone is the first, second, or third block
      - moves left along the row of stones
